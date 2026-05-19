@@ -5,7 +5,7 @@ __pycache__/
 uv.lock
 # C extensions
 *.so
-
+.DS_Store
 # Distribution / packaging
 .Python
 build/
